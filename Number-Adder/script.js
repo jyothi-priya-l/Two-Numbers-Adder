@@ -8,6 +8,7 @@ addButton.addEventListener("click", function () {
 
   //! perform calculations
   let sum = parseFloat(num1) + parseFloat(num2);
-  result.innerHTML = sum;
+  result.innerHTML = '<i class="fas fa-equals icon"></i>' + sum;
 });
+
 
